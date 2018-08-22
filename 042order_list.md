@@ -4,7 +4,7 @@
 * Signature required: Yes
 * Request Header: 
   authorization:"xxxx" (32-digit capital letters, see generating methos in <API invocation instruction>)
-* Request Url:https://api.coinex.com/v1/order/pending
+* Request Url:http://api.patinfo.cn/orders/list
 * Request parameter:
 <table>
 <thead>
