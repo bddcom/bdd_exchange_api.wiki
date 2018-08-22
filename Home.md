@@ -10,7 +10,15 @@ Open and simple, Bdd API makes sure that you can build your own trading tools to
 
 
 ### Market API
+* [Acquire Market Statistics](https://github.com/bddcom/bdd_exchange_api/wiki/021ticker)
+* [Acquire Market Depth](https://github.com/bddcom/bdd_exchange_api/wiki/022depth)
+* [Acquire Latest Transaction Data](https://github.com/bddcom/bdd_exchange_api/wiki/023deals)
+
 
 ### Account API
+* [Inquire Account Balance](https://github.com/bddcom/bdd_exchange_api/wiki/031balance)
+
 
 ### Order API
+* [Create Order](https://github.com/bddcom/bdd_exchange_api/wiki/041create_order)
+* [Acquire Order List](https://github.com/bddcom/bdd_exchange_api/wiki/042order_list)
