@@ -1,4 +1,4 @@
-## Server Time
+# Server Time
 * Request description: get server time
 * Request type: GET
 * Signature required: No
