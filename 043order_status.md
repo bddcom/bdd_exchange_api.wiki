@@ -139,14 +139,8 @@ To guarantee server performance, all cancelled unexecuted orders will be deleted
 * Example:
 ````````
 # Request
-POST http://api.patinfo.cn/orders/order_detail
-# Request.Body
-{
-  "appkey":"d9da98eace514a408460de2309c36174",
-  "market":"BTCUSDT",  # market type
-  "order_id": 11,
-  "time": 1513746038,
-}
+GET http://api.patinfo.cn/orders/order_detail?appkey=d9da98eace514a408460de2309c36174&market=BTCUSDT&order_id=11&time=1513746038
+
 # Response
 {
   "status":0,
