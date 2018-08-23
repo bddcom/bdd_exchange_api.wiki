@@ -3,7 +3,7 @@
 * Request type: GET
 * Signature required: Yes
   Request Header: authorization:"xxxx" (32-digit capital letters, see generating methos in <API invocation instruction>)
-* Request Url:http://api.patinfo.cn/orders/order_cancel
+* Request Url:http://api.patinfo.cn/orders/cancel
 * Request parameter:
 <table>
 <thead>
