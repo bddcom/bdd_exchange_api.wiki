@@ -29,7 +29,7 @@
 <tr>
 <td align="left">merge</td>
 <td align="left">String</td>
-<td align="left">Yes</td>
+<td align="left">NO(default'0')</td>
 <td align="left">'0', '0.1', '0.01', '0.001', '0.0001', '0.00001', '0.000001', '0.0000001', '0.00000001</td>
 </tr>
 </tbody>
@@ -80,7 +80,7 @@
 * Example:
 ````````
 # Request
-GET http://api.patinfo.cn/market/depth?market=ETHUSDT&level=20&merge=0
+GET http://api.patinfo.cn/market/depth?market=ETHUSDT&level=20&merge=0.01
 # Response
 {
   "code": 0,
