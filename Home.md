@@ -9,9 +9,9 @@ Open and simple, Bdd API makes sure that you can build your own trading tools to
 * [Status Error Description](https://github.com/bddcom/bdd_exchange_api/wiki/014error_status)
 
 ### Public Api
-* [Server Time](https://github.com/bddcom/bdd_exchange_api/wiki/01public)
-* [Acquire Market List](https://github.com/bddcom/bdd_exchange_api/wiki/02public)
-* [Acquire Currency List](https://github.com/bddcom/bdd_exchange_api/wiki/03public)
+* [Server Time](https://github.com/bddcom/bdd_exchange_api/wiki/011server-time)
+* [Acquire Market List](https://github.com/bddcom/bdd_exchange_api/wiki/012market)
+* [Acquire Currency List](https://github.com/bddcom/bdd_exchange_api/wiki/013currency)
 
 
 ### Market API
