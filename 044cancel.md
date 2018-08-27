@@ -16,10 +16,10 @@
 </thead>
 <tbody>
 <tr>
-<td align="left">appkey</td>
+<td align="left">apikey</td>
 <td align="left">String</td>
 <td align="left">Yes</td>
-<td align="left">appkey</td>
+<td align="left">apikey</td>
 </tr>
 <tr>
 <td align="left">time</td>
@@ -48,7 +48,7 @@
 * Example:
 ````````
 # Request
-Get http://api.patinfo.cn/orders/cancel?order_id=249&market=ETHUSDT&tonce=1513746038&appkey=d9da98eace514a408460de2309c36174
+Get http://api.patinfo.cn/orders/cancel?order_id=249&market=ETHUSDT&tonce=1513746038&apikey=d9da98eace514a408460de2309c36174
 
 # Response
 {
