@@ -17,7 +17,7 @@
 </thead>
 <tbody>
 <tr>
-<td align="left">appkey</td>
+<td align="left">apikey</td>
 <td align="left">String</td>
 <td align="left">Yes</td>
 <td align="left">appkey</td>
@@ -54,7 +54,7 @@
 * Example:
 ````````
 # Request
-GET http://api.patinfo.cn/account/balance?appkey=d9da98eace514a408460de2309c36174&time=1513746038
+GET http://api.patinfo.cn/account/balance?apikey=d9da98eace514a408460de2309c36174&time=1513746038
 # Response
 {
  "status": 0,
