@@ -1,6 +1,6 @@
 # Create Order
 * Request description:create order.
-* Request type: POST
+* Request type: GET
 * Signature required: Yes
 * Request Header:
   authorization:"xxxx" (32-digit capital letters, see generating methos in <API invocation instruction>)
@@ -17,10 +17,10 @@
 </thead>
 <tbody>
 <tr>
-<td align="left">appkey</td>
+<td align="left">apikey</td>
 <td align="left">String</td>
 <td align="left">Yes</td>
-<td align="left">appkey</td>
+<td align="left">apikey</td>
 </tr>
 <tr>
 <td align="left">time</td>
@@ -148,17 +148,7 @@
 * Example:
 ``````````
 # Request
-POST http://api.patinfo.cn/orders/create_order
-# Request.Body
-{
-  "appkey":" BFFA64957AA240F6BBEA26F4E07EC0D9",
-  "amount": "56.5",  # order count
-  "price": "10",    # order price
-  "side": "buy",    # order side, buy|sell
-  "type":  "limit",  # order type, limit|market
-  "market":"ETHUSDT",  # market type
-  "time": 1513746038,
-}
+GET http://api.patinfo.cn/orders/create_order?apikey=d9da98eace514a408460de2309c36174&amount=1&price=32&side=buy&type=limit&market=ETHUSDT&time=1513746038
 # Response
 {
   "status":0,
