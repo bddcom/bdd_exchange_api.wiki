@@ -29,3 +29,8 @@ Open and simple, Bdd API makes sure that you can build your own trading tools to
 * [Acquire Order List](https://github.com/bddcom/bdd_exchange_api/wiki/042order_list)
 * [Acquire Order Status](https://github.com/bddcom/bdd_exchange_api/wiki/043order_status)
 * [Cancel Order](https://github.com/bddcom/bdd_exchange_api/wiki/044cancel)
+
+## WebSocket API Introduction
+
+* [API Invocation Description (Must Read)](https://github.com/bddcom/bdd_exchange_api/wiki/041request_description)
+* [Code Error Description](https://github.com/bddcom/bdd_exchange_api/wiki/042error_code)
