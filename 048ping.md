@@ -1,5 +1,6 @@
 ## PING
 * Ping
+
 #example
 
 #Request
@@ -8,10 +9,11 @@
   "params":[],
   "id": 11
  }
-
+````
 #Response
 {
   "error": null,
   "result": "pong",
   "id": 11
 }
+````
