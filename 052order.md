@@ -8,8 +8,7 @@
 {
   "method":"order.query",
   "params":[
-    "BTCBCH",  # market
-    0,         # side, 0 no limit, 1 sell, 2 buy
+    "BTCUSDT",  # market
     0,         # ofsset
     10         # limit
     ],
@@ -33,7 +32,7 @@
         "id": 51880,
         "left": "0.97",
         "maker_fee": "0",
-        "market": "BTCBCH",
+        "market": "BTCUSDT",
         "mtime": 1513735851.478364,   # modify time
         "price": "9",
         "side": 2,                    # 1 sell, 2 buy.
@@ -55,7 +54,7 @@
 
 {
   "method":"order.subscribe",
-  "params":["BTCBCH"], # market list
+  "params":["BTCUSDT"], # market list
   "id":15
 }
 
@@ -74,7 +73,7 @@
         "id": 51880,
         "left": "0.97",
         "maker_fee": "0",
-        "market": "BTCBCH",
+        "market": "BTCUSDT",
         "mtime": 1513735851.478364,
         "price": "9",
         "side": 2,  # 1 sell, 2 buy.
