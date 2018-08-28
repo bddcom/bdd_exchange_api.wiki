@@ -2,7 +2,7 @@
 * Ping
 
 #example
-
+````
 #Request
 {
   "method":"server.ping",
