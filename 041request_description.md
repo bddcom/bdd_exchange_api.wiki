@@ -1,6 +1,6 @@
 # Invocation Instruction
 1. Link address for WebSocket: wss://socket.coinex.com/
-1. API usage is based on plans in Websocket Protocol JSON RPC. Previous subscription will be cancelled if repeated 
+1. API usage is based on plans in Websocket Protocol [JSON RPC](https://www.jsonrpc.org/specification_v1). Previous subscription will be cancelled if repeated 
    subscription is made for data of the same kind.
 1. Not support mulit-market in websocket subscription.
 
