@@ -34,3 +34,21 @@ Open and simple, Bdd API makes sure that you can build your own trading tools to
 
 * [API Invocation Description (Must Read)](https://github.com/bddcom/bdd_exchange_api/wiki/041request_description)
 * [Code Error Description](https://github.com/bddcom/bdd_exchange_api/wiki/042error_code)
+
+
+### System API
+* [Ping](https://github.com/bddcom/bdd_exchange_api/wiki/048ping)
+* [System Time](https://github.com/bddcom/bdd_exchange_api/wiki/049time)
+
+
+### Market API
+* [Market Status API](https://github.com/bddcom/bdd_exchange_api/wiki/053state)
+* [Market Depth API](https://github.com/bddcom/bdd_exchange_api/wiki/044depth)
+* [Latest Transaction API](https://github.com/bddcom/bdd_exchange_api/wiki/045deals)
+* [K-Line Data API](https://github.com/bddcom/bdd_exchange_api/wiki/046kline)
+
+
+### Trading API
+* [ID Verification API](https://github.com/bddcom/bdd_exchange_api/wiki/050id_verification)
+* [Asset API](https://github.com/bddcom/bdd_exchange_api/wiki/051asset)
+* [Order API](https://github.com/bddcom/bdd_exchange_api/wiki/052order)
