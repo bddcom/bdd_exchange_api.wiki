@@ -6,5 +6,10 @@
 * [Acquire Market List](https://github.com/bddcom/bdd_exchange_api/wiki/012market)
 * [Acquire Currency List](https://github.com/bddcom/bdd_exchange_api/wiki/013currency)
 ### Market Api
+* [Acquire Market Statistics](https://github.com/bddcom/bdd_exchange_api/wiki/)
+* [Acquire Market Statistics](https://github.com/bddcom/bdd_exchange_api/wiki/)
+* [Acquire Market Statistics](https://github.com/bddcom/bdd_exchange_api/wiki/)
 ### Account Api
+* [Acquire Market Statistics](https://github.com/bddcom/bdd_exchange_api/wiki/)
 ### Order Api
+* [Acquire Market Statistics](https://github.com/bddcom/bdd_exchange_api/wiki/)
