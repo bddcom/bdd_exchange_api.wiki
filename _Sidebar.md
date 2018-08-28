@@ -6,10 +6,28 @@
 * [Acquire Market List](https://github.com/bddcom/bdd_exchange_api/wiki/012market)
 * [Acquire Currency List](https://github.com/bddcom/bdd_exchange_api/wiki/013currency)
 ### Market Api
-* [Acquire Market Statistics](https://github.com/bddcom/bdd_exchange_api/wiki/)
-* [Acquire Market Statistics](https://github.com/bddcom/bdd_exchange_api/wiki/)
-* [Acquire Market Statistics](https://github.com/bddcom/bdd_exchange_api/wiki/)
+* [Acquire Market Statistics](https://github.com/bddcom/bdd_exchange_api/wiki/021ticker)
+* [Acquire Market Depth](https://github.com/bddcom/bdd_exchange_api/wiki/022depth)
+* [Acquire Latest Transaction Data](https://github.com/bddcom/bdd_exchange_api/wiki/023deals)
 ### Account Api
-* [Acquire Market Statistics](https://github.com/bddcom/bdd_exchange_api/wiki/)
+* [Inquire Account Balance](https://github.com/bddcom/bdd_exchange_api/wiki/031balance)
 ### Order Api
-* [Acquire Market Statistics](https://github.com/bddcom/bdd_exchange_api/wiki/)
+* [Create Order](https://github.com/bddcom/bdd_exchange_api/wiki/041create_order)
+* [Acquire Order List](https://github.com/bddcom/bdd_exchange_api/wiki/042order_list)
+* [Acquire Order Status](https://github.com/bddcom/bdd_exchange_api/wiki/043order_status)
+* [Cancel Order](https://github.com/bddcom/bdd_exchange_api/wiki/044cancel)
+### WebSocket API Introduction
+* [API Invocation Description (Must Read)](https://github.com/bddcom/bdd_exchange_api/wiki/041request_description)
+* [Code Error Description](https://github.com/bddcom/bdd_exchange_api/wiki/042error_code)
+### System API
+* [Ping](https://github.com/bddcom/bdd_exchange_api/wiki/048ping)
+* [System Time](https://github.com/bddcom/bdd_exchange_api/wiki/049time)
+### Market API
+* [Market Status API](https://github.com/bddcom/bdd_exchange_api/wiki/053state)
+* [Market Depth API](https://github.com/bddcom/bdd_exchange_api/wiki/044depth)
+* [Latest Transaction API](https://github.com/bddcom/bdd_exchange_api/wiki/045deals)
+* [K-Line Data API](https://github.com/bddcom/bdd_exchange_api/wiki/046kline)
+### Trading API
+* [ID Verification API](https://github.com/bddcom/bdd_exchange_api/wiki/050id_verification)
+* [Asset API](https://github.com/bddcom/bdd_exchange_api/wiki/051asset)
+* [Order API](https://github.com/bddcom/bdd_exchange_api/wiki/052order)
